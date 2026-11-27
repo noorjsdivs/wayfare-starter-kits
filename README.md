@@ -1,14 +1,23 @@
 # Wayfare Starter Kit
 
+![Wayfare Starter Kit: the website, the admin console and the mobile app](.github/social-preview.png)
+
 The small set of files you need to follow **Wayfare from Scratch**, the free course where we build a full-stack flight booking platform from an empty folder: a NestJS API gateway with private microservices on RabbitMQ, PostgreSQL and Redis, a Next.js website, a Next.js admin console and an Expo mobile app, typed end to end.
 
 Everything in the course is typed live, except what a keyboard cannot make: icons, app images, and one long design file exported from the design. Those files live here.
+
+## Watch the course
+
+[![Part 1: Build a Full-Stack Flight Booking Platform from Scratch](.github/course-part-1.jpg)](https://youtu.be/XFHbvpIdxDs)
+
+**[▶ Part 1 on YouTube: Build a Full-Stack Flight Booking Platform from Scratch (NestJS Microservices API)](https://youtu.be/XFHbvpIdxDs)**
 
 ## Links
 
 | | |
 | --- | --- |
-| 📺 **The course on YouTube** | [youtube.com/@reactjsBD](https://www.youtube.com/@reactjsBD) |
+| ▶️ **Part 1 on YouTube** | [youtu.be/XFHbvpIdxDs](https://youtu.be/XFHbvpIdxDs) |
+| 📺 **The channel** | [youtube.com/@reactjsBD](https://www.youtube.com/@reactjsBD) |
 | 🌐 **Live website** | [wayfare.reactbd.com](https://wayfare.reactbd.com) |
 | 🛠 **Live admin console** | [admin.wayfare.reactbd.com](https://admin.wayfare.reactbd.com) |
 | 🛒 **Complete source code** (website, admin console, NestJS API and the Expo app) | [buymeacoffee.com/reactbd/e/602492](https://buymeacoffee.com/reactbd/e/602492) |
