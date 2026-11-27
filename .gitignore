@@ -1,0 +1,8 @@
+# Env files hold secrets: never commit them. The names-only template stays.
+.env
+.env.*
+!.env.example
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
